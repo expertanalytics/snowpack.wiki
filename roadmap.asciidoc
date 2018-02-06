@@ -1,0 +1,16 @@
+# Roadmap
+
+## Snowbird (Snowpack implemented in FEniCS)
+* Implement water transport equation
+* Implement visco elastic solver
+* Couple all solvers into one simulator
+* Implement constitutive relations
+* Time series input (temperature, radiation, precipitation, radiation, wind)
+* Figure out abstractions for the layer data
+
+## Snowpack in template C++
+* Evaluate data structures for efficient reassembly of the variational problem
+* Choose LA-library (eigen, armadillo?)
+* Triangulation of the DTM
+* Wind transport equation
+* Translate snowbird
